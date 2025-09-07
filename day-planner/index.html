@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🗓️ Day Planner</h1>
+
+    <!-- Task Form -->
+    <form id="taskForm">
+      <input type="text" id="taskInput" placeholder="Enter task" required>
+      <input type="time" id="timeInput" required>
+      <input type="date" id="dateInput" required>
+
+      <!-- Category Selection -->
+      <select id="categoryInput" required>
+        <option value="Work">Work</option>
+        <option value="Personal">Personal</option>
+        <option value="Study">Study</option>
+      </select>
+
+      <!-- Reminder (minutes before) -->
+      <input type="number" id="reminderInput" placeholder="Reminder (min)" min="0">
+      <button type="submit">Add Task</button>
+    </form>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="sortBtn">🔃 Sort by Time</button>
+      <button id="showAllBtn">📋 Show All Tasks</button>
+      <button id="calendarBtn">📅 Calendar</button>
+      <button id="darkModeBtn">🌙 Dark Mode</button>
+    </div>
+
+    <!-- Search & Filter -->
+    <div class="search-filter">
+      <input type="text" id="searchInput" placeholder="🔍 Search tasks...">
+      <select id="filterCategory">
+        <option value="all">All Categories</option>
+        <option value="Work">Work</option>
+        <option value="Personal">Personal</option>
+        <option value="Study">Study</option>
+      </select>
+    </div>
+
+    <!-- Task List -->
+    <ul id="taskList"></ul>
+
+    <!-- Calendar View -->
+    <div id="calendarView" class="hidden">
+      <h2>📅 Calendar</h2>
+      <div id="calendarGrid" class="calendar-grid"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 | Developed by <span>Umar Farooq</span> | Day Planner</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
